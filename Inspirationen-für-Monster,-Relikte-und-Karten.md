@@ -42,12 +42,12 @@
 - Kassandra: Prophetin und Priesterin des Appollo, wurde verflucht, sodass alle ihre Prophezeiungen nicht geglaubt wurden. Warnte vor dem trojanischem Pferd. (cardraw mit discard/ change intentions?)
 ### Argonauten:
 - Ankaios^2 : Einer aus Arkadien, der andere Sohn des Posidon, der Halbgott verspotete einen rießen Eber. Wodurch beide starben. (Wrath?)
-- Kalaiis und Zete: gefflügelte Boreaden (Halbgötter des Boreas Inkarnation des kalten Nordwinds) (Kälte effekt?)
-- kaeneus(davor kaenis): Ursprünglich eine Frau, nach etwas Liebe mit Poseidon bat er ihr ein Geschenk an. Sie bat darum ein Mann zu werden. Poseidon klatschte Unverwundbarkeit noch obendrauf (Schild aus Effekte Stacks? Grab?)
+- Kalaiis und Zete: geflügelte Boreaden (Halbgötter des Boreas Inkarnation des kalten Nordwinds) (Kälte effekt?)
+- Kaeneus(davor Kaenis): Ursprünglich eine Frau, nach etwas Liebe mit Poseidon bat er ihr ein Geschenk an. Sie bat darum ein Mann zu werden. Poseidon klatschte Unverwundbarkeit noch obendrauf (Schild aus Effekte Stacks? Grab?)
 - Idas. streitlustiger Wilder. Hat gerne mit Herkules und Jason Streit angefangen (Wrath).
 - Autolykos: Großvater von Odysseus. angeblich listiger als´sein Nachfahre (Block/Carddraw/Buff?)
-- Herakles: legendärer Halbgott. Jeder kennt ihn. Wurde spätter vergöttert. (Boon-Karte?)
-- Pollux und Kastor: Zwillingshalbgötter von Zeus. Legendäre Fastkämpfer (Multi attack)
+- Herakles: legendärer Halbgott. Jeder kennt ihn. Wurde später vergöttert. (Boon-Karte?)
+- Pollux und Kastor: Zwillingshalbgötter von Zeus. Legendäre Faustkämpfer (Multi attack)
 - Idmon: legendärer Seher, der vorrausah, das er auf der Reise sterben wird (great cardraw mit debuff?)
 - Jason: legendärer Anführer der Argonauten. Schließlich Besitzer des goldenem Vließ. (Heilung/+Schaden pro verlorenem Leben?)
 - Orpheus: legendärer Sänger und Barde. Versuchte seine Geliebte aus der Unterwelt zu holen, was ihm beinahe gelingte (Grave revive?)
