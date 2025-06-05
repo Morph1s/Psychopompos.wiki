@@ -2,7 +2,7 @@
 
 ### Enemies:
 - Orthos: zweikoepfiger Hund;
-- Draken: drachenaenliche echsen (Zähne können weiter Draken spawnen)
+- Draken: drachen aenliche echsen (Zähne können weiter Draken spawnen)
 - Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick, Schlangenhaar)
 - Arachne: spinnenfrau (war gut im Weben, Athena wurde neidisch und verwandelte sie)
 
