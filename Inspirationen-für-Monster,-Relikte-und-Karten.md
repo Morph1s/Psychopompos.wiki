@@ -2,9 +2,9 @@
 
 ### Monster:
 - Orthos: zweikoepfiger Hund;
-- Draken: drachenaenliche echsen (Zaehne haben besondere faehigkeiten)
-- Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
-- Arachne: spinnenfrau (war gut im Weben, athena wurde neidisch und verwandelte sie)
+- Draken: drachenaenliche echsen (Zähne können weiter Draken spawnen)
+- Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick, Schlangenhaar)
+- Arachne: spinnenfrau (war gut im Weben, Athena wurde neidisch und verwandelte sie)
 
 ### Relikte:
 
