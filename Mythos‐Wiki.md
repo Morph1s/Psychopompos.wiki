@@ -21,7 +21,7 @@ Die Furien sind aus dem Blut des Uranos geboren worden und sind chtonische Goett
 
 
 ## Weitere Chthonische Götter 
-_Götter die in der Unterwelt leben oder mit ihr in Verbindung stehen_
+_(Götter die in der Unterwelt leben oder mit ihr in Verbindung stehen)_
 
 - Erinnyen/Furien bestrafen die Toten in Tartarus.
 - Demeter (Da das wachsen der Pflanzen unter der Erde beginnt).
