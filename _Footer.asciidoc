@@ -2,8 +2,7 @@ Inspirationen fuer Monster Karten und Relikte
 
 Monster:
 
-Orthos: zweikoepfiger Hund
-
+Orthos: zweikoepfiger Hund;
 Draken: drachenaenliche echsen (Zaehne haben besondere faehigkeiten
 gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
 arachne: spinnenfrau (war gut im Weben, athena wurde neidisch und verwandelte sie)
