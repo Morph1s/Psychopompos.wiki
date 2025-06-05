@@ -1,6 +1,6 @@
 Allgemeines Wiki der griechischen Götter der Unterwelt und mehr
 
-Wichtige Goetter:
+Wichtige Götter:
 ==================
 
 **Hades**
