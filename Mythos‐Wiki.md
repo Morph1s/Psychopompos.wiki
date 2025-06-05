@@ -8,20 +8,20 @@ Herr von Hades(Unterwelt; ja die heißen gleich). Gott der Toten, später unter 
 ### Charon
 Fährmann der Styx (älter Acheron). Hilft allen Seelen die richtig bestattet wurden, aka den Obolus bezahlen (rituele Münze in/auf Mund), In die Unterwelt zu kommen und ist damit ein Psychopompos (Ein Epithet der speziell den Göttern gegeben wurde, die die Seelen in die Unterwelt führen ). Wird meist mit einem Scharfen Blick beschrieben und allgemein als einen rauen Typen beschrieben. Wurde früher mit ärmlichen Kleider beschrieben.
 
-*Hermes
+### Hermes
 olympischer Gott der Reisenden, Händler, Diebe, Heiler, Hirte, öffentlichen Reden und Wegen, olympischer Botschafter, Psychopompos und manchmal auch mit Profetischen Gaben. Wird mit Reisehut (Runder Bauernhut), geflügeltem Sandalen und Caduceus (Stab mit zwei Schlangen drum herum) als junger Athlet dargestellt. Sein Symboltiere sind der Hahn, Schildkröten und Ziegen. Es gibt an wichtigen Wegen, Kreuzungen, und Grenzen viereckige Statuen von ihm (viereckigen Säulen mit Hermes-Kopf/-Büste und Genital) die Herme heißen. Die ganze Genital-Symbolik macht ihm auch im chthonischem Sinne eine Fruchtbarkeits-Gottheit. Weitere Symbole sind Palmen, die Zahl vier und Weihrauch. Epithets sind unter anderem: epimelios (Tier Beschützer), aggelos (Botschafter), hegemonios (Beschuetzer der Reisenden), psychopompos (Seelenführer), Empolaios (im Handel und Verkehr Beschäftigter), pheletes (Dieb), chthonius (unterweltlich), eriboas (laut schreiend). 
 
-*Persephone
+### Persephone
 Frühlingsgöttin; Tochter von Demeter(Göttin aller Pflanzen). Auf eine Laune von Zeus heraus, hat Hades Persephone in die Unterwelt „entführt“ und geheiratet, ob es freiwillig war, oder doch nur Stockholm-Syndrom, wird heftig diskutiert. Demeter, die sich sehr um sie kümmerte, wurde traurig und hat angefangen nach ihr zu suchen. Wegen ihrer Trauer und weil sie Helios(Titan der Sonne) und Hekate (Göttin der Magie wird meist mit Fackeln dargestellt) darum bat mitzusuchen, wurden die Tage kürzer und die Pflanzen wuchsen nicht mehr. Als die anderen Olympier dies bemerkten, wanden sie sich an Hades, um Persephone wieder zu bekommen. Persephone hat aber ,entweder "aus Versehen" oder durch eine List von Hades, eine Frucht der Unterwelt(Granatapfel) gegessen, wodurch sie gezwungen ist zu bleiben. Schließlich konnte man sich einigen, dass Persephone für zwei Drittel des Jahres an die Oberfläche zurückkehren darf, und das restliche Jahr bei Hades in der Unterwelt verbringt. Wenn also jedes Jahr Persephone nach unten steigt wird Demeter wieder traurig und ein neuer Winter beginnt, während sie in der Unterwelt als Königin empfangen wird; nach ihrer Rückkehr freut sich Demeter wieder und die Pflanzen fangen an zu sprießen (In Griechenland wurde nur zwischen drei Jahreszeiten unterschieden deswegen die Drittel). Epithet: Sie hat nicht wirklich Epithet sondern mehr alternative Namen wie: Kore (Maid) ,Despoina ("Herrin") und angeblich sogar einen geheimen Namen.
 
 
-*Erinnyen
+### Erinnyen
 Die Furien sind aus dem Blut des Uranos geboren worden und sind chtonische Goetter der Verdamnis und Rache. Sie leben im Tartarus und sorgen dafuer, das alle verdammten Seelen bestraft werden. Die drei Geschwister heissen: Alekto (endlose Wut), Megaera (neidischer Zorn) und Tisiphone (rachsuechtige Zerstoerung)
 
 
 
-Weitere Chthonische Götter 
-(Götter die in der Unterwelt leben oder mit ihr in Verbindung stehen):
+## Weitere Chthonische Götter 
+_Götter die in der Unterwelt leben oder mit ihr in Verbindung stehen_
 
 - Erinnyen/Furien bestrafen die Toten in Tartarus.
 - Demeter (Da das wachsen der Pflanzen unter der Erde beginnt).
