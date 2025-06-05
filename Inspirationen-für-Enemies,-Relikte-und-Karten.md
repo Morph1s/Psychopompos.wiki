@@ -1,6 +1,6 @@
 ## Inspirationen fuer Monster Karten und Relikte
 
-### Monster:
+### Enemies:
 - Orthos: zweikoepfiger Hund;
 - Draken: drachenaenliche echsen (Zähne können weiter Draken spawnen)
 - Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick, Schlangenhaar)
