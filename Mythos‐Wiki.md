@@ -64,7 +64,7 @@ Ist ein Gedicht von Hesiod, welches über den Anfang der Welt und die Stammbäum
 *Zeus bekam den Donnerkeil mit dem er Blitze verschießt, Poseidons Dreizack der Stürme entfesselt, und Hades Helm der Furcht, der in unsichtbar macht.
 
 ## Nyx und ihre vielen konzeptedefienierende Kinder
-Nyx hat unzählige Kinder mit Erebus gezeugt, welche alle mehr oder weniger unterbewusste menschliche Konzepte definieren. Mit Ausnahmen sind sie alle chtonisch.
+Nyx hat unzählige Kinder mit Erebus gezeugt, welche alle mehr oder weniger unterbewusste menschliche Konzepte definieren. Mit Ausnahmen sind sie alle chtonisch. Die wichtigsten sind:
 - Aether und Herma (Licht und Tag) sind ihre ersten Kinder und sind nicht chtonische Urgötter.
 - Moiren: Sie schneidern das Schicksal über alle Seelen (auch Götter und Urgötter) mit Fäden. Clotho spinnt den Faden (Geburt), Lachesis verknüpft die Fäden (Begenungen), Atropos schneidet den Faden (Ende). 
 ### Weiter Kinder:
