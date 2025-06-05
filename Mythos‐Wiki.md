@@ -65,7 +65,7 @@ Ist ein Gedicht von Hesiod, welches über den Anfang der Welt und die Stammbäum
 
 ## Nyx und ihre vielen konzeptedefienierende Kinder
 Nyx hat unzählige Kinder mit Erebus gezeugt, welche alle mehr oder weniger unterbewusste menschliche Konzepte definieren. Mit Ausnahmen sind sie alle chtonisch.
--Aether und Herma (Licht und Tag) sind ihre ersten Kinder und sind nicht chtonische Urgötter.
--Moiren: Sie schneidern das Schicksal über alle Seelen (auch Götter und Urgötter) mit Fäden. Clotho spinnt den Faden (Geburt), Lachesis verknüpft die Fäden (Begenungen), Atropos schneidet den Faden (Ende). 
+- Aether und Herma (Licht und Tag) sind ihre ersten Kinder und sind nicht chtonische Urgötter.
+- Moiren: Sie schneidern das Schicksal über alle Seelen (auch Götter und Urgötter) mit Fäden. Clotho spinnt den Faden (Geburt), Lachesis verknüpft die Fäden (Begenungen), Atropos schneidet den Faden (Ende). 
 ### Weiter Kinder:
 Moros (Verdamnis), Ker (die gewaltsame Tod), Thanatos (der friedlicher Tod), Hypnos (Schlaf), Oneiroi (Traum), Momus (Schuld), Nemesis (Rache), Apate (Täuschung), Philotes (freundschaftliche (nicht platonisch) Liebe), Geras (Alter), Eris(Chaos, Unordnung), Oizys (Elend und Kummer)
