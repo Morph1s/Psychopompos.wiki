@@ -1,21 +1,52 @@
-Inspirationen fuer Monster Karten und Relikte
+## Inspirationen fuer Monster Karten und Relikte
 
-Monster:
+### Monster:
+- Orthos: zweikoepfiger Hund;
+- Draken: drachenaenliche echsen (Zaehne haben besondere faehigkeiten)
+- gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
+- Arachne: spinnenfrau (war gut im Weben, athena wurde neidisch und verwandelte sie)
 
-Orthos: zweikoepfiger Hund;
-Draken: drachenaenliche echsen (Zaehne haben besondere faehigkeiten
-gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
-arachne: spinnenfrau (war gut im Weben, athena wurde neidisch und verwandelte sie)
+### Relikte:
 
-Relikte:
-
-Niobes Fels: Ein Fels der salziges Wasser (Traenen) staendig speit. 
+- Niobes Fels: Ein Fels der salziges Wasser (Traenen) staendig speit. 
 (Niobe war eine Koenigin die ueber ihre 12 Kinder prahlte weswegen ihre Kinder getoetet und sie selbst in einem trauerdem Stein verwandelt wurde)
-Medusas Kopf: auch im toten Zustand vermag sein Antliz seinen Betrachter zu versteinern
-Narzisse: Narzisse war ein schoener Prinz der so selbstverliebt war, das er im Wasser beihnahe ertrank apollo verwandelte ihn vorher in die Blume
-Lethe Zweig: Zeichen von Hypnos Gott de schlafes, verspricht angenehme Traume indenen Alptraume vergessen werden.
-Lotusfrucht: Auf einer Insel waehrend Odyssiues' Reise waren Leute die in einer art trance waren. Die Lotusfruechte bewirkten, das man alles vergass und glueckselig wurde.
-Philomelas Tepich: Wurde von ihrem Schwager vergewaltigt. Damit sie nichts sagen konnte hat er ihre Zunge rausgeschnitten und sie eingesperrt. Sie schafte aber mit einem gewebten Teppich ihrer Schwester Bescheid zu geben. Letzlich versuchten sie und ihre Schwester vor dem Mann zu fliehen und baten die Goetter um Hilfe. Diese antworteten und verwaandelte sie in schoene Singvoegel.
-Paris' goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Helene, und wurde dadurch ausloeser des trojanischem Krieges.
+- Medusas Kopf: auch im toten Zustand vermag sein Antliz seinen Betrachter zu versteinern
+- Narzisse: Narziss war ein schoener Prinz der so selbstverliebt war, das er im Wasser beihnahe ertrank. Apollo verwandelte ihn vorher in die Blume.
+- Zweig der Lethe: Zeichen von Hypnos Gott de schlafes, verspricht angenehme Traeume indenen Alptraume vergessen werden.
+- Lotusfrucht: Auf einer Insel waehrend Odyssiues' Reise waren Leute die in einer Art Trance waren. Die Lotusfruechte auf der Insel bewirkten, dass man seine Vergangenheit vergass und glueckselig wurde.
+- Philomelas Tepich: Wurde von ihrem Schwager vergewaltigt. Damit sie nichts sagen konnte hat er ihre Zunge rausgeschnitten und sie eingesperrt. Sie schafte aber mit einem selbst gewebten Teppich ihrer Schwester Bescheid zu geben. Letzlich versuchten sie und ihre Schwester vor dem Mann zu fliehen und baten die Goetter um Hilfe. Diese antworteten und verwaandelte sie in schoene Singvoegel.
+- Paris' goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Aphrodite und als Belohnung gab sie ihm die bereits verheiratete Frau Hellena.
 
-Karten:
+## Karten(Helden):
+### verschiedene Mythen:
+- Damokles: Koenig aus einer Fabel. Über ihn hing ein Schwert am seidenem Faden welches immer kurz davor war auf ihn runter zu fahren. (Damokles Effekt)
+- Actaeon: Jäger. Wurde von Artemis, weil er sie nackt gesehen hat, in einen Hirsch verwandelt und von seinen eigenen Jagdhunden gefressen. (Wunden)
+- Narziss: selbstverliebter Prinz. Ist beim betrachten seines Spiegelbilde ihn einem See beinahe ertrunken. Apollo hat ihn vorher in die Blume verwandelt
+### trojanischer Krieg:
+- Helenos: griechischer Krieger und Seher im trojanischem Krieg. (carddraw + Schaden?)
+- Achilles: lägenderär unverwundbarer gr. Krieger. tödliche Schwachstelle an de der Ferse (Schildbuff mit gefährlichem Debuff?)
+- Patrokolos: Achilles' Liebhaber. gr. (Schild + Schaden)?
+- Automedon: Achilles' Wagenlenker. Seine Pferde waren unsterblich. (Schild + carddraw?)
+- Odysseus: lägenderer Stratege, sehr listig, hat nach dem Krieg seine berühmte Odysse. (mächtiger Buff/ Carddraw/ Phalanx?)
+- Ajax klein und Ajax groß: grichische Krieger. einer Rießig, der andere kleiwüchsig
+- Diomedes: gr. KriegerKönig. Verwundete Aphrodite und stahl von Troja die Pallas Athena (große Statue)
+- Nestor: weiser Berater der Griechen
+- Makhaon und Podaleirios: gr. Aerztebrüder und Halbgötter von Asklepios(Ärztegott) haben während dem Krieg viele Leben gerettet (Heileffekte?)
+- Agamemnon: König der Griechen. Eheman der Hellena. Er führte die Armeen nach Troja nach der Entführung seiner Frau. 
+- Hellena: wunderschöne Königin der Griechen. Aphrodite half Paris sie zu entführen. Leider nur der große Preis im Krieg.
+- Hektor: legendaerer trojanischer Krieger. Stärkster der Trojaner. Epischer Kampf mit Achilles wo er starb. (Wrath/Multi-Attack?)
+- Deiphobos: Bruder Hektors wurde von Athena getäuscht und getötet. (Kobo zu Hektor?)
+- Polydamas: vorsichtiger Berater Hektors. während Hektor immer losrannte, versuchte er ihn zur Vorsicht zu ermahnen (Schildkombo zu Hektor?)
+- Paris: legendärer schöner Prinz von Troja. Entführer Hellena und damit Auslöser des trojanischem Kriegs. Er hat den Pfeil geschossen der Achilles Ferse traf.
+- Kassandra: Prophetin und Priesterin des Appollo, wurde verflucht, sodass alle ihre Prophezeiungen nicht geglaubt wurden. Warnte vor dem trojanischem Pferd. (cardraw mit discard/ change intentions?)
+### Argonauten:
+- Ankaios^2 : Einer aus Arkadien, der andere Sohn des Posidon, der Halbgott verspotete einen rießen Eber. Wodurch beide starben. (Wrath?)
+- Kalaiis und Zete: gefflügelte Boreaden (Halbgötter des Boreas Inkarnation des kalten Nordwinds) (Kälte effekt?)
+- kaeneus(davor kaenis): Ursprünglich eine Frau, nach etwas Liebe mit Poseidon bat er ihr ein Geschenk an. Sie bat darum ein Mann zu werden. Poseidon klatschte Unverwundbarkeit noch obendrauf (Schild aus Effekte Stacks? Grab?)
+- Idas. streitlustiger Wilder. Hat gerne mit Herkules und Jason Streit angefangen (Wrath).
+- Autolykos: Großvater von Odysseus. angeblich listiger als´sein Nachfahre (Block/Carddraw/Buff?)
+- Herakles: legendärer Halbgott. Jeder kennt ihn. Wurde spätter vergöttert. (Boon-Karte?)
+- Pollux und Kastor: Zwillingshalbgötter von Zeus. Legendäre Fastkämpfer (Multi attack)
+- Idmon: legendärer Seher, der vorrausah, das er auf der Reise sterben wird (great cardraw mit debuff?)
+- Jason: legendärer Anführer der Argonauten. Auf der suche des golden Vließ. (Heilung/+Schaden pro verlorenem Leben?)
+- Orpheus: legendärer Sänger und Barde. Versuchte seine Geliebte aus der Unterwelt zu holen, was ihm beinahe gelingte (Grave revive?)
