@@ -3,7 +3,7 @@
 ## Wichtige Götter:
 
 ### Hades:
-Herr von Hades(Unterwelt; ja die heißen gleich). Gott der Toten, später unter den Römern als Pluto auch von Reichtum (Schätze unter der Erde). Hat als Machtsymbol den Helm der Finsternis (Macht seinen Träger unsichtbar). Ältester der Brüder (Zeus und Poseidon). Sohn der Titanen Chronos und Rhea. Wird meist schwarz mit einem Bident(Trident aber nur zwei Zacken), Helm und Cerberus dargestellt. Manchmal auch mit Glatze. Ehemann von Persephone. Epithets (Titel/Adjektive die vor einem Götternamen stehen): Plouton (Reicher), Polydégmon (Gastgeber der Vielen), Eubouleús (guter Ratgeber, im Sinne von carpe diem (Nutz-den-Tag-Philosophie)), Moiragetes (Schicksalführer).
+Herr von Hades (Unterwelt; ja die heißen gleich). Gott der Toten, später unter den Römern als Pluto auch von Reichtum (Schätze unter der Erde). Hat als Machtsymbol den Helm der Finsternis (Macht seinen Träger unsichtbar). Ältester der Brüder (Zeus und Poseidon). Sohn der Titanen Chronos und Rhea. Wird meist schwarz mit einem Bident(Trident aber nur zwei Zacken), Helm und Cerberus dargestellt. Manchmal auch mit Glatze. Ehemann von Persephone. Epithets (Titel/Adjektive die vor einem Götternamen stehen): Plouton (Reicher), Polydégmon (Gastgeber der Vielen), Eubouleús (guter Ratgeber, im Sinne von carpe diem (Nutz-den-Tag-Philosophie)), Moiragetes (Schicksalführer).
 
 ### Charon
 Fährmann der Styx (älter Acheron). Hilft allen Seelen die richtig bestattet wurden, aka den Obolus bezahlen (rituele Münze in/auf Mund), In die Unterwelt zu kommen und ist damit ein Psychopompos (Ein Epithet der speziell den Göttern gegeben wurde, die die Seelen in die Unterwelt führen ). Wird meist mit einem Scharfen Blick beschrieben und allgemein als einen rauen Typen beschrieben. Wurde früher mit ärmlichen Kleider beschrieben.
@@ -12,7 +12,7 @@ Fährmann der Styx (älter Acheron). Hilft allen Seelen die richtig bestattet wu
 olympischer Gott der Reisenden, Händler, Diebe, Heiler, Hirte, öffentlichen Reden und Wegen, olympischer Botschafter, Psychopompos und manchmal auch mit Profetischen Gaben. Wird mit Reisehut (Runder Bauernhut), geflügeltem Sandalen und Caduceus (Stab mit zwei Schlangen drum herum) als junger Athlet dargestellt. Sein Symboltiere sind der Hahn, Schildkröten und Ziegen. Es gibt an wichtigen Wegen, Kreuzungen, und Grenzen viereckige Statuen von ihm (viereckigen Säulen mit Hermes-Kopf/-Büste und Genital) die Herme heißen. Die ganze Genital-Symbolik macht ihm auch im chthonischem Sinne eine Fruchtbarkeits-Gottheit. Weitere Symbole sind Palmen, die Zahl vier und Weihrauch. Epithets sind unter anderem: epimelios (Tier Beschützer), aggelos (Botschafter), hegemonios (Beschuetzer der Reisenden), psychopompos (Seelenführer), Empolaios (im Handel und Verkehr Beschäftigter), pheletes (Dieb), chthonius (unterweltlich), eriboas (laut schreiend). 
 
 ### Persephone
-Frühlingsgöttin; Tochter von Demeter(Göttin aller Pflanzen). Auf eine Laune von Zeus heraus, hat Hades Persephone in die Unterwelt „entführt“ und geheiratet, ob es freiwillig war, oder doch nur Stockholm-Syndrom, wird heftig diskutiert. Demeter, die sich sehr um sie kümmerte, wurde traurig und hat angefangen nach ihr zu suchen. Wegen ihrer Trauer und weil sie Helios(Titan der Sonne) und Hekate (Göttin der Magie wird meist mit Fackeln dargestellt) darum bat mitzusuchen, wurden die Tage kürzer und die Pflanzen wuchsen nicht mehr. Als die anderen Olympier dies bemerkten, wanden sie sich an Hades, um Persephone wieder zu bekommen. Persephone hat aber ,entweder "aus Versehen" oder durch eine List von Hades, eine Frucht der Unterwelt(Granatapfel) gegessen, wodurch sie gezwungen ist zu bleiben. Schließlich konnte man sich einigen, dass Persephone für zwei Drittel des Jahres an die Oberfläche zurückkehren darf, und das restliche Jahr bei Hades in der Unterwelt verbringt. Wenn also jedes Jahr Persephone nach unten steigt wird Demeter wieder traurig und ein neuer Winter beginnt, während sie in der Unterwelt als Königin empfangen wird; nach ihrer Rückkehr freut sich Demeter wieder und die Pflanzen fangen an zu sprießen (In Griechenland wurde nur zwischen drei Jahreszeiten unterschieden deswegen die Drittel). Epithet: Sie hat nicht wirklich Epithet sondern mehr alternative Namen wie: Kore (Maid) ,Despoina ("Herrin") und angeblich sogar einen geheimen Namen.
+Frühlingsgöttin; Tochter von Demeter (Göttin aller Pflanzen). Auf eine Laune von Zeus heraus, hat Hades Persephone in die Unterwelt „entführt“ und geheiratet, ob es freiwillig war, oder doch nur Stockholm-Syndrom, wird heftig diskutiert. Demeter, die sich sehr um sie kümmerte, wurde traurig und hat angefangen nach ihr zu suchen. Wegen ihrer Trauer und weil sie Helios(Titan der Sonne) und Hekate (Göttin der Magie wird meist mit Fackeln dargestellt) darum bat mitzusuchen, wurden die Tage kürzer und die Pflanzen wuchsen nicht mehr. Als die anderen Olympier dies bemerkten, wanden sie sich an Hades, um Persephone wieder zu bekommen. Persephone hat aber ,entweder "aus Versehen" oder durch eine List von Hades, eine Frucht der Unterwelt(Granatapfel) gegessen, wodurch sie gezwungen ist zu bleiben. Schließlich konnte man sich einigen, dass Persephone für zwei Drittel des Jahres an die Oberfläche zurückkehren darf, und das restliche Jahr bei Hades in der Unterwelt verbringt. Wenn also jedes Jahr Persephone nach unten steigt wird Demeter wieder traurig und ein neuer Winter beginnt, während sie in der Unterwelt als Königin empfangen wird; nach ihrer Rückkehr freut sich Demeter wieder und die Pflanzen fangen an zu sprießen (In Griechenland wurde nur zwischen drei Jahreszeiten unterschieden deswegen die Drittel). Epithet: Sie hat nicht wirklich Epithet sondern mehr alternative Namen wie: Kore (Maid) ,Despoina ("Herrin") und angeblich sogar einen geheimen Namen.
 
 
 ### Erinnyen
@@ -32,24 +32,25 @@ _(Götter die in der Unterwelt leben oder mit ihr in Verbindung stehen)_
 - Chaos(Urgottheit/Ort allen Ursprungs) liegt in den tiefsten Tiefen und ist das älteste von Allem. Aus ihm kamen am Anfang der Welt die andern Urgöttern.
 
 
-Aufbau der Unterwel:
+## Aufbau der Unterwel:
 Wenn ein Mensch starb wurde sie erstmal von Thanatos(Sohn der Nyx und der wortwörtliche Tod) nur am Ufer der Styx angespült. Wenn sie gescheit begraben wurden, konnten sie danach von Charon übergesetzt werden, oder mussten selbst rüber kommen. Manchmal habe sie auch Glück und wurden von Hermes direkt geliefert. Im Hades angekommen wurden sie auf der Asphodelwiese von drei Totenrichtern gerichtet. Wenn sie einfach nur ihr Leben gelebt haben, blieben sie hier als einfache Schatten die zwischen den Gräsern umherwandeln. Waren sie besonders gut konnte man entweder in die elysischen Gefilden gehen, wo sie Glückseligkeit erwartet; diese wurden vom Fluss Lethe umspült der Fluss des Vergessens, sodass man im ewigem Glück schwelgt; Oder aber entscheidet sich zu reinkanieren und fünfmal ein gutes Leben zu führen, dann kam man auf die Insel der Glückseligen Elysion, wo wahres Glück wartet. Wurde sein Leben verurteilt, hat man ihn in den Tartarus geworfen, wo man auf ewig von den Erinnyen/Furien bestraft wird. Besonders starke Vergehen wurde mit grausam ironischen Bestrafungen geahndet. Bewacht wird der Hades vom berühmten Dreiköpfigen Hund Kerberos/Cerberus (Fun-Fakt angeblich heißt Kerberos einfach nur gepunktet, Hades hat also sein Höllenvieh einfach Spot genannt)
 
 
-Die Flüße der Unterwelt:
-Styx Fluss des Hasses und der Schwüre 
+## Die Flüße der Unterwelt:
+
+###Styx Fluss des Hasses und der Schwüre 
 Umkreist siebenmal die Unterwelt. Kerberos wartet am anderem Ufer auf Charons Ladung neuer Seelen und bewacht das Tor zu Hades. Eide die über dem Wasser der Styx oder auf ihrer Nymphe (die auch einfach nur Styx heißt) gemacht wurden sind bindend und haben große Konsequenzen. Eine Gottheit beispielweise wird sieben Jahre lang verbannt und darf kein Ambrosia und Nektar (göttliche Speisen und Trunk) zu sich nehmen. 
 
-Lethe Fluss des Vergessens
+### Lethe Fluss des Vergessens
 Nachdem Gericht, müssen oder dürfen die meisten Schatten aus ihm trinken, um ihr irdisches Dasein zu vergessen. Fließt um die elysischen Gefilden und die Insel Elision. Hypnos der Gott des Schlaffes, hat als Symbol ein Zweig von einer Pappel die am Fluss Lethe steht, vom dessen Harz man einschlafen kann.
 
-Acheron Fluss des Elend/Wehe
+### Acheron Fluss des Elend/Wehe
 War in früheren Erzählungen der sumpfige Hauptfluss, der später von der Styx verdrängt wurde. Nach Plato kommen einige Seelen zum „windigem Fluss", um als Tier wiedergeboren zu werden.
 
-Phlegeton Fluss des Schmerzes und des Feuers
+### Phlegeton Fluss des Schmerzes und des Feuers
 Umgibt als Grenzfluss den Tartarus und fließt auch in ihm. Nach anderen Erzählungen kommen alle Unterweltflüsse aus dem Tartarus. Manche Erzählungen behaupten, dass sein Wasser/Feuer heilende Kräfte hat, damit die Elenden, die bestraft werden, ihre Qualen immer frisch spüren können. Nach anderen Erzählung ist der Phlegeton für Vulkanausbrüche verantwortlich.
 
-Cocytus (ja der heißt wirklich so) Fluss der Klagen 
+###Cocytus (ja der heißt wirklich so) Fluss der Klagen 
 Ein Fluss in dem die Elenden fließen, die entweder nicht von Charon herübergebracht wurden, oder allgemein ein Fluss, indem Verbrecher und Mörder bestraft wurden. Zu ihm konnte ich am wenigsten finden.
 
 
