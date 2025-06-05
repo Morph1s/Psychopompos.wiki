@@ -3,19 +3,20 @@
 ### Monster:
 - Orthos: zweikoepfiger Hund;
 - Draken: drachenaenliche echsen (Zaehne haben besondere faehigkeiten)
-- gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
+- Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick schlangenhaar)
 - Arachne: spinnenfrau (war gut im Weben, athena wurde neidisch und verwandelte sie)
 
 ### Relikte:
 
 - Niobes Fels: Ein Fels der salziges Wasser (Traenen) staendig speit. 
 (Niobe war eine Koenigin die ueber ihre 12 Kinder prahlte weswegen ihre Kinder getoetet und sie selbst in einem trauerdem Stein verwandelt wurde)
-- Medusas Kopf: auch im toten Zustand vermag sein Antliz seinen Betrachter zu versteinern
+- Medusas Kopf: auch im toten Zustand vermag ihr Antliz seinen Betrachter zu versteinern
 - Narzisse: Narziss war ein schoener Prinz der so selbstverliebt war, das er im Wasser beihnahe ertrank. Apollo verwandelte ihn vorher in die Blume.
-- Zweig der Lethe: Zeichen von Hypnos Gott de schlafes, verspricht angenehme Traeume indenen Alptraume vergessen werden.
+- Zweig der Lethe: Zeichen von Hypnos Gott des Schlafes, verspricht angenehme Traeume indem Alptraume vergessen werden. (Karten aus Deck entfernen?/bessere Rast?)
 - Lotusfrucht: Auf einer Insel waehrend Odyssiues' Reise waren Leute die in einer Art Trance waren. Die Lotusfruechte auf der Insel bewirkten, dass man seine Vergangenheit vergass und glueckselig wurde.
 - Philomelas Tepich: Wurde von ihrem Schwager vergewaltigt. Damit sie nichts sagen konnte hat er ihre Zunge rausgeschnitten und sie eingesperrt. Sie schafte aber mit einem selbst gewebten Teppich ihrer Schwester Bescheid zu geben. Letzlich versuchten sie und ihre Schwester vor dem Mann zu fliehen und baten die Goetter um Hilfe. Diese antworteten und verwaandelte sie in schoene Singvoegel.
-- Paris' goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Aphrodite und als Belohnung gab sie ihm die bereits verheiratete Frau Hellena.
+- Eris goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Aphrodite und als Belohnung gab sie ihm die bereits verheiratete Frau Hellena. (Wähle zwischen drei Effekte?)
+- Das goldene Vließ: Lägenderes Artefakt, welches heilt und Stärkt und großen Wohlstand bringt. (kleines Haus aus Spire in krass?)
 
 ## Karten(Helden):
 ### verschiedene Mythen:
@@ -29,7 +30,7 @@
 - Automedon: Achilles' Wagenlenker. Seine Pferde waren unsterblich. (Schild + carddraw?)
 - Odysseus: lägenderer Stratege, sehr listig, hat nach dem Krieg seine berühmte Odysse. (mächtiger Buff/ Carddraw/ Phalanx?)
 - Ajax klein und Ajax groß: grichische Krieger. einer Rießig, der andere kleiwüchsig
-- Diomedes: gr. KriegerKönig. Verwundete Aphrodite und stahl von Troja die Pallas Athena (große Statue)
+- Diomedes: gr. Kriegerkönig. Verwundete Aphrodite und Ares.
 - Nestor: weiser Berater der Griechen
 - Makhaon und Podaleirios: gr. Aerztebrüder und Halbgötter von Asklepios(Ärztegott) haben während dem Krieg viele Leben gerettet (Heileffekte?)
 - Agamemnon: König der Griechen. Eheman der Hellena. Er führte die Armeen nach Troja nach der Entführung seiner Frau. 
@@ -48,5 +49,5 @@
 - Herakles: legendärer Halbgott. Jeder kennt ihn. Wurde spätter vergöttert. (Boon-Karte?)
 - Pollux und Kastor: Zwillingshalbgötter von Zeus. Legendäre Fastkämpfer (Multi attack)
 - Idmon: legendärer Seher, der vorrausah, das er auf der Reise sterben wird (great cardraw mit debuff?)
-- Jason: legendärer Anführer der Argonauten. Auf der suche des golden Vließ. (Heilung/+Schaden pro verlorenem Leben?)
+- Jason: legendärer Anführer der Argonauten. Schließlich Besitzer des goldenem Vließ. (Heilung/+Schaden pro verlorenem Leben?)
 - Orpheus: legendärer Sänger und Barde. Versuchte seine Geliebte aus der Unterwelt zu holen, was ihm beinahe gelingte (Grave revive?)
