@@ -1,4 +1,4 @@
-## Inspirationen fuer Monster Karten und Relikte
+## Inspirationen fuer Enemies Karten und Relikte
 
 ### Enemies:
 - Orthos: zweikoepfiger Hund;
