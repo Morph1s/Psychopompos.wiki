@@ -22,7 +22,17 @@
 - Philomelas Tepich: Wurde von ihrem Schwager vergewaltigt. Damit sie nichts sagen konnte hat er ihre Zunge rausgeschnitten und sie eingesperrt. Sie schafte aber mit einem selbst gewebten Teppich ihrer Schwester Bescheid zu geben. Letzlich versuchten sie und ihre Schwester vor dem Mann zu fliehen und baten die Goetter um Hilfe. Diese antworteten und verwaandelte sie in schoene Singvoegel.
 - Eris goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Aphrodite und als Belohnung gab sie ihm die bereits verheiratete Frau Hellena. (Wähle zwischen drei Effekte?)
 - Das goldene Vließ: Lägenderes Artefakt, welches heilt und Stärkt und großen Wohlstand bringt. (mehr max HP?)
-- 
+- clothos Spindel: (mehr Kartenblohnung)
+- lachesis nadel: (mehr Fragezeichen?)
+- Atropos Schere: (naechste Begenung hat nur ein HP/ kein Startitem)
+- Hekates Fackel: (keine Monster in ??)
+- Hermes Fluegelschuhe: (ignoriere Pfade.)
+- Theseues Schiff: Eigentlich nur ein philosophisches Gedankenexperiment. Wenn man Einzelteile oft genug ersetzt bleibt das Original das Original? (Transformiere alle Startkarten?)
+- Flasche von Ichor : Ichor ist das goldene Blut der Goetter. (Mehr maximale Energie)
+- Ambrosia: Trank der Goetter. Verbrennt Sterbliche (Mehr Maximale Energie maxHP?)
+- Nektar: Speise der Goetter. Verbrennt Sterbliche (permament Regen aber maxHP reduziert)
+- Keres Schwert: (Irgendein Staerke Buff Nach besigen von Gegner, nur whaerend Kampf)
+- Thanatos Sense: (Heilung/1maxHP nach besigen, nur waehrend Kampf) 
 
 ## Karten(Helden):
 ### verschiedene Mythen:
