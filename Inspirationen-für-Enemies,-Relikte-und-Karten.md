@@ -32,7 +32,7 @@
 - Ambrosia: Trank der Goetter. Verbrennt Sterbliche (Mehr Maximale Energie maxHP?)
 - Nektar: Speise der Goetter. Verbrennt Sterbliche (permament Regen aber maxHP reduziert)
 - Keres Schwert: (Irgendein Staerke Buff Nach besigen von Gegner, nur whaerend Kampf)
-- Thanatos Sense: (Heilung/1maxHP nach besigen, nur waehrend Kampf) 
+- Thanatos Sense: (Heilung/1maxHP nach besiegen) 
 
 ## Karten(Helden):
 ### verschiedene Mythen:
