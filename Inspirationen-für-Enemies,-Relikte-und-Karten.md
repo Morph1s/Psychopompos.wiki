@@ -5,6 +5,11 @@
 - Draken: drachen aenliche echsen (Zähne können weiter Draken spawnen)
 - Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick, Schlangenhaar)
 - Arachne: spinnenfrau (war gut im Weben, Athena wurde neidisch und verwandelte sie)
+- Empusa: weibliche Daemonen mit einem Eselbein und menschlichem Mechanischem.Vampirische Faehigkeiten(Gestaltwandel, verfuehrung) Diener der Hekate(Magie und Wegkreuzung)
+- Harpien: Raubvoegel mit Frauenkopf. Schnell wie der Wind und sehr stuermisch. Bringen angeblich Menschen direkt zu den Furien.
+- Sirenen: Meerjunfrauen die Seemaenner mit suessen Stimmen in den Tod locken.
+- Chimaere: Klassischerweise ein Loewenmonster mit mehreren Tierkoepfen, Ziegenkoerper und zwei Schlangen als Schweif. Es gibt aber tausend Variationen.
+- Mantikore:  Loewenmonster mit menschlichem Gesicht (manchmal gesamter Oberkoerper) und Skorpionenstachel (eins oder zwei).
 
 ### Relikte:
 
@@ -16,7 +21,8 @@
 - Lotusfrucht: Auf einer Insel waehrend Odyssiues' Reise waren Leute die in einer Art Trance waren. Die Lotusfruechte auf der Insel bewirkten, dass man seine Vergangenheit vergass und glueckselig wurde.
 - Philomelas Tepich: Wurde von ihrem Schwager vergewaltigt. Damit sie nichts sagen konnte hat er ihre Zunge rausgeschnitten und sie eingesperrt. Sie schafte aber mit einem selbst gewebten Teppich ihrer Schwester Bescheid zu geben. Letzlich versuchten sie und ihre Schwester vor dem Mann zu fliehen und baten die Goetter um Hilfe. Diese antworteten und verwaandelte sie in schoene Singvoegel.
 - Eris goldener Apfel: Die Goetter Athene,Hera und Aphrodite wollten wissen wer die schoenste unter ihnen ist und baten den trojanischen Prinz den goldenen Apfel der schoensten zu geben. Paris gab ihn Aphrodite und als Belohnung gab sie ihm die bereits verheiratete Frau Hellena. (Wähle zwischen drei Effekte?)
-- Das goldene Vließ: Lägenderes Artefakt, welches heilt und Stärkt und großen Wohlstand bringt. (kleines Haus aus Spire in krass?)
+- Das goldene Vließ: Lägenderes Artefakt, welches heilt und Stärkt und großen Wohlstand bringt. (mehr max HP?)
+- 
 
 ## Karten(Helden):
 ### verschiedene Mythen:
