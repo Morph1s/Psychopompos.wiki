@@ -39,7 +39,7 @@ Wenn ein Mensch starb wurde sie erstmal von Thanatos(Sohn der Nyx und der wortw�
 ## Die Flüße der Unterwelt:
 
 ### Styx Fluss des Hasses und der Schwüre 
-Umkreist siebenmal die Unterwelt. Kerberos wartet am anderem Ufer auf Charons Ladung neuer Seelen und bewacht das Tor zu Hades. Eide die über dem Wasser der Styx oder auf ihrer Nymphe (die auch einfach nur Styx heißt) gemacht wurden sind bindend und haben große Konsequenzen. Eine Gottheit beispielweise wird sieben Jahre lang verbannt und darf kein Ambrosia und Nektar (göttliche Speisen und Trunk) zu sich nehmen. 
+Umkreist siebenmal die Unterwelt. Kerberos wartet am anderem Ufer auf Charons Ladung neuer Seelen und bewacht das Tor zu Hades. Eide die über dem Wasser der Styx oder auf ihrer Nymphe (die auch einfach nur Styx heißt) gemacht wurden sind bindend und haben große Konsequenzen. Eine Gottheit beispielweise wird sieben Jahre lang verbannt und kann kein Ambrosia und Nektar (göttliche Speisen und Trunk) zu sich nehmen. 
 
 ### Lethe Fluss des Vergessens
 Nachdem Gericht, müssen oder dürfen die meisten Schatten aus ihm trinken, um ihr irdisches Dasein zu vergessen. Fließt um die elysischen Gefilden und die Insel Elision. Hypnos der Gott des Schlaffes, hat als Symbol ein Zweig von einer Pappel die am Fluss Lethe steht, vom dessen Harz man einschlafen kann.
