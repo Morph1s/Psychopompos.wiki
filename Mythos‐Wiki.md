@@ -67,8 +67,9 @@ Ist ein Gedicht von Hesiod, welches über den Anfang der Welt und die Stammbäum
 Nyx hat unzählige Kinder mit Erebus gezeugt, welche alle mehr oder weniger unterbewusste menschliche Konzepte definieren. Mit Ausnahmen sind sie alle chtonisch. Die wichtigsten sind:
 - Aether und Herma (Licht und Tag) sind ihre ersten Kinder und sind nicht chtonische Urgötter.
 - Moiren: Sie schneidern das Schicksal über alle Seelen (auch Götter und Urgötter) mit Fäden. Clotho spinnt den Faden (Geburt), Lachesis verknüpft die Fäden (Begenungen), Atropos schneidet den Faden (Ende). 
+- Oneirois (Traeume) : Traumgottheiten die Botschaften der Goetter, Verwirung oder Alptraeume in den Traeumen der Menschen bringen. Morpheus (Gestalt) bringt in menschlicher Gestalt Prophezeiung und Botschaften der Goetter. Phobetor (Erschreckend) bringt in bestialischer Gestalt Alptraeume. Und Phantasos (Fantasie) bringt in Gestalt von abstrakten Gegenstaenden Verwirrung und abstrakte Traeume.
 ### Weiter Kinder:
-Moros (Verdamnis), Ker (die gewaltsame Tod), Thanatos (der friedlicher Tod), Hypnos (Schlaf), Oneiroi (Traum), Momus (Schuld), Nemesis (Rache), Apate (Täuschung), Philotes (freundschaftliche (nicht platonisch) Liebe), Geras (Alter), Eris(Chaos, Unordnung), Oizys (Elend und Kummer)
+- Moros (Verdamnis, Die Vorahnung das etwas schlimmes passiert) - Ker / Keres (eine oder mehrer Todesgotheit/en , die gewaltsame Tod) - Thanatos (der friedlicher Tod) - Hypnos (Schlaf, Eine Papel an der Lethe ist sein Symbol wodurch er auch fuer Vergesslichkeit steht) - Momus (Schuld) - Nemesis (Rache) - Apate (Täuschung) - Philotes (freundschaftliche (nicht platonisch) Liebe) - Geras (Alter) - Eris(Chaos, Unordnung) - Oizys (Elend und Kummer, Symbol sind Giftpflanzen um einer Elenden Frau)
 
 ## wichtigsten Mythen
 
