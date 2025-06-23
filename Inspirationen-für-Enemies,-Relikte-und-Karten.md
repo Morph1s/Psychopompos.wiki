@@ -10,6 +10,7 @@
 - Sirenen: Meerjunfrauen die Seemaenner mit suessen Stimmen in den Tod locken.
 - Chimaere: Klassischerweise ein Loewenmonster mit mehreren Tierkoepfen, Ziegenkoerper und zwei Schlangen als Schweif. Es gibt aber tausend Variationen.
 - Mantikore:  Loewenmonster mit menschlichem Gesicht (manchmal gesamter Oberkoerper) und Skorpionenstachel (eins oder zwei).
+- Hydra: mehrkoepfiges (6-15)* Schlangen monster mit extrem giftigem Atem und Blut. Beim abschlagen wachsen ein bis drei* Koepfe nach. Nachdem die Wunde verbrannt wurde, wuchsen die Koepfe nicht mehr nach. Hat einen unsterblichen kopf, der nur mit einem goetlichem Schwert durchtrennt werden konnte* (* je nach Mythos)
 
 ### Relikte:
 
