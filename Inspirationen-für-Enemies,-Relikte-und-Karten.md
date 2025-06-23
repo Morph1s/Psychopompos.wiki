@@ -4,7 +4,7 @@
 - Orthos: zweikoepfiger Hund;
 - Draken: drachen aenliche echsen (Zähne können weiter Draken spawnen)
 - Gorgonen: dreier Geschwister unter ihnen Medusa (steinernder Blick, Schlangenhaar)
-- Arachne: spinnenfrau (war gut im Weben, Athena wurde neidisch und verwandelte sie)
+- Arachne: spinnenfrau (war gut im Weben, Athena wurde neidisch und verwandelte sie in die Mutter aller Spinnen)
 - Empusa: weibliche Daemonen mit einem Eselbein und menschlichem Mechanischem.Vampirische Faehigkeiten(Gestaltwandel, verfuehrung) Diener der Hekate(Magie und Wegkreuzung)
 - Harpien: Raubvoegel mit Frauenkopf. Schnell wie der Wind und sehr stuermisch. Bringen angeblich Menschen direkt zu den Furien.
 - Sirenen: Meerjunfrauen die Seemaenner mit suessen Stimmen in den Tod locken.
@@ -14,8 +14,10 @@
 
 ### Relikte:
 
-- Ariadnes Faden : Ariadne gab dieses Knaeul dem Theseus, damit er sich im Labyrinth des Minotaurus zurecht fand.
-- Icarus Fluegel : Daidolos versuchte mit diesem aus seiner Gefangenschaft zusammen mit seinem Neffen Icarus zu entkommen. Er schaerfte ein, nicht zu nah an die Sonne zu fliegen, da die Fluegel aus Wachs waren. Icarus ignorierte den Rat flog zur sonne empor und fiel schliesslich ins Meer.
+- Zahn der Graeae: Die Graeae waren ein Trio von alten Hexen, die sich ein Auge und ein Zahn teilten. Nur die mit dem Auge konnte sehen und nur die mit dem Zahn verstaendlich sprechen.
+- Auge der Graeae: Perseus schnappte sich das Auge und erpresste die Graeae um die Positon der Medusa herauszufinden.
+- Ariadnes Faden: Ariadne gab dieses Knaeul dem Theseus, damit er sich im Labyrinth des Minotaurus zurecht fand.
+- Icarus Fluegel: Daidolos versuchte mit diesem aus seiner Gefangenschaft zusammen mit seinem Neffen Icarus zu entkommen. Er schaerfte ein, nicht zu nah an die Sonne zu fliegen, da die Fluegel aus Wachs waren. Icarus ignorierte den Rat flog zur sonne empor und fiel schliesslich ins Meer.
 - Deidolos Miniatur Labyrinth: Deidolos war ein genialer Erfinder der das Labyrinth vom Minotaurus nach Befehl von Minos konstruierte. Dies ist eine kleine Miniatur davon.
 - Nessos Horn: Trophaee des Herkules ueber den Flussgeist. Da er Gott eines Flusses war sprudeln auch aus diesem Horn nasch Bedarf Koestlichkeiten aller Art.
 - Nessos Hemd: Nessos war ein Flussgeist in Form eine Zentauren. Er und Herkules buhlten um die selbe Frau worauf hin sie sich versuchten zu toeten. Natuerlich gewann Herkules aber Nessos sagte der Frau, das falls sie jemals denkt, das er untreu wird, soll er sein Blut an die innenwand seines Hemdes anbringen. Er versprach es wuerde als eine Art Liebestrank wirken. Tasaechlich war sein Blut hochaetzend und fuehrte schliesslich zu Herkules Tod.
@@ -49,7 +51,7 @@
 - Pirithous: Hoerte von Theseus Heldentaten und versuchte ihn Herauszuforden. Nach dem Kampf wurden sie beste Freund. Sie beschlossen gemeinsam Toechter der Goetter zu stehelen, wobei Pirithous sich fuer Persephonne entschied, beide wurden von den Furien bestraft, wobei Theseus noch mit dem Leben davon kam.
 - Ariadne: Half Theseus das Labyrinth zu navigieren. Sie wollte ihn heiraten wurde aber von ihm auf einer Insel zurueck gelassen. Dionyseus(Gott des Weins) erbamte sich ihre und heiratete sie.
 - Minos: Koenig ueber Kreta. Strenger aber gerechter Koenig. Sowohl gefuerchtet als auch respektiert. Wurde nach seinem Tod von Hades zu einem der drei Richter gemacht. 
-- Persseus: Der vielleicht einzige Held mit einem unironischem Happy End. Hat die Medusa erschlagen und wurde gerechter Koenig (Hatte einen unsichtbaren Helm von Athena und fliegende Schuhe von Hermes bekommen)
+- Perseus: Der vielleicht einzige Held mit einem unironischem Happy End. Hat die Medusa erschlagen und wurde gerechter Koenig (Hatte einen unsichtbaren Helm von Athena und fliegende Schuhe von Hermes bekommen)
 - Hyppolyta: Amazonenkoenigin und treue Anhaengerin des Ares. Wurde von Herkules herausgefordert und heiratete Theseus.
 - Daidolos: Genialer Erfinder sehr involviert im Ursprung des Minotaurus, weswegen er von Minos auf einem Turm eingesperrt wurde, schaffte es zu fliehen
 - Astarion: Nur Daidolos und die Koenigsfamielie wussten von dem Geburtsnamen der Bestie. Als Minos einen von Poseideon geschickten Bulle nicht opferte sonder fuer sich behielte, tat sich Poseidon mit Aphrodite zusammen, um Pasiphae, die Frau des Koenigs in den Bullen verlieben zu lassen. Sie bat Daidolos um Hilfe und er gab ihr eine ausgehoelte kuenstliche Kuh, womit sie sich dem Bullen naehern konnte. Die ganze Eskapade fuehrte schliesslich zu einem Kind mit Kalbskopf...
