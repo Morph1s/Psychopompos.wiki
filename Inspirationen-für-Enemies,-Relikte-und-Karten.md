@@ -77,7 +77,7 @@
 - Kalaiis und Zete: geflügelte Boreaden (Halbgötter des Boreas Inkarnation des kalten Nordwinds) (Kälte effekt?)
 - Kaeneus(davor Kaenis): Ursprünglich eine Frau, nach etwas Liebe mit Poseidon bat er ihr ein Geschenk an. Sie bat darum ein Mann zu werden. Poseidon klatschte Unverwundbarkeit noch obendrauf (Schild aus Effekte Stacks? Grab?)
 - Idas. streitlustiger Wilder. Hat gerne mit Herkules und Jason Streit angefangen (Wrath).
-- Autolykos: Großvater von Odysseus. angeblich listiger als´sein Nachfahre (Block/Carddraw/Buff?)
+- Autolykos: Großvater von Odysseus. angeblich listiger als´sein Nachfahre. Konnte sich und die Dinge die er stiehlt verwandeln. (Block/Carddraw/Buff?)
 - Herakles: legendärer Halbgott. Jeder kennt ihn. Wurde später vergöttert. (Boon-Karte?)
 - Pollux und Kastor: Zwillingshalbgötter von Zeus. Legendäre Faustkämpfer (Multi attack)
 - Idmon: legendärer Seher, der vorrausah, das er auf der Reise sterben wird (great cardraw mit debuff?)
